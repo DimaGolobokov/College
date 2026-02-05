@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="462cf69dd6f3418680289ba6fc36a615" Name="Diagram1">
+        <EntityTypeShape EntityType="CollegeDBModel.Classroom" Width="1.5" PointX="3" PointY="13.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.Curriculum" Width="1.5" PointX="3" PointY="5.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.Discipline" Width="1.5" PointX="0.75" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.Equipment" Width="1.5" PointX="5.25" PointY="22.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.Grade" Width="1.5" PointX="10.5" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.LibraryItem" Width="1.5" PointX="5.25" PointY="18.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.LibraryLoan" Width="1.5" PointX="7.5" PointY="14.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.Schedule" Width="1.5" PointX="5.25" PointY="9.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.Specialty" Width="1.5" PointX="0.75" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.Student" Width="1.5" PointX="5.25" PointY="14" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.StudentTransferHistory" Width="1.5" PointX="7.5" PointY="10" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.StudyGroup" Width="1.5" PointX="3" PointY="9.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.sysdiagrams" Width="1.5" PointX="2.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="CollegeDBModel.Teacher" Width="1.5" PointX="3" PointY="17" IsExpanded="true" />
+        <AssociationConnector Association="CollegeDBModel.FK__Equipment__Class__10566F31" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__Schedule__Classr__2645B050" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__Curriculu__Disci__0D7A0286" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__Curriculu__Speci__0C85DE4D" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__Grade__Disciplin__2B0A656D" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__Schedule__Discip__245D67DE" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__Grade__ScheduleI__2BFE89A6" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__Grade__StudentID__2A164134" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__LibraryLo__Libra__3493CFA7" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__LibraryLo__Stude__339FAB6E" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__Schedule__StudyG__236943A5" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__Schedule__Teache__25518C17" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__StudyGrou__Speci__14270015" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__Student__StudyGr__19DFD96B" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__StudentTr__Stude__1DB06A4F" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__StudentTr__FromG__1EA48E88" ManuallyRouted="false" />
+        <AssociationConnector Association="CollegeDBModel.FK__StudentTr__ToGro__1F98B2C1" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
